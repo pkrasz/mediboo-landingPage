@@ -1,10 +1,12 @@
 import { getDictionary } from "@/i18n";
 import type { Locale } from "@/i18n/config";
+import { localeHomePath } from "@/i18n/config";
+import { getLocaleAssets } from "@/lib/assets";
 import {
   APP_ICON_PATH,
   APPLE_APP_STORE_URL,
-  HOME_DESCRIPTION_EN,
-  HOME_DESCRIPTION_PL,
+  HOME_DESCRIPTIONS,
+  OFFER_CURRENCY,
   SITE_NAME,
   SITE_URL,
   SOCIAL_PROFILE_URLS,
@@ -18,7 +20,7 @@ interface StructuredDataProps {
 // Intentionally no aggregateRating/review until there are real App Store ratings to show.
 export function StructuredData({ locale }: Readonly<StructuredDataProps>) {
   const dictionary = getDictionary(locale);
-  const pageUrl = locale === "pl" ? `${SITE_URL}/pl/` : `${SITE_URL}/`;
+  const pageUrl = `${SITE_URL}${localeHomePath(locale)}`;
   const iconUrl = `${SITE_URL}${APP_ICON_PATH}`;
 
   const graph = [
@@ -43,15 +45,15 @@ export function StructuredData({ locale }: Readonly<StructuredDataProps>) {
       operatingSystem: "iOS",
       url: pageUrl,
       inLanguage: locale,
-      description: locale === "pl" ? HOME_DESCRIPTION_PL : HOME_DESCRIPTION_EN,
+      description: HOME_DESCRIPTIONS[locale],
       image: iconUrl,
-      screenshot: `${SITE_URL}/images/heroDeviceView_${locale}.png`,
+      screenshot: `${SITE_URL}${getLocaleAssets(locale).heroScreenshot}`,
       downloadUrl: APPLE_APP_STORE_URL,
       installUrl: APPLE_APP_STORE_URL,
       offers: {
         "@type": "Offer",
         price: "0",
-        priceCurrency: "USD",
+        priceCurrency: OFFER_CURRENCY[locale],
       },
       publisher: {
         "@type": "Person",

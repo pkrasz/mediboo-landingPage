@@ -19,7 +19,9 @@ export const Navbar = ({ locale, t }: Readonly<NavbarProps>) => {
   const navigation = [
     { href: `${withLocalePrefix(locale)}#features`, label: t.nav.features },
     { href: `${withLocalePrefix(locale)}#how-it-works`, label: t.nav.howItWorks },
-    { href: `${withLocalePrefix(locale)}#testimonials`, label: t.nav.testimonials },
+    ...(t.testimonials.items.length > 0
+      ? [{ href: `${withLocalePrefix(locale)}#testimonials`, label: t.nav.testimonials }]
+      : []),
     { href: `${withLocalePrefix(locale)}#faq`, label: t.nav.faq },
   ];
 
@@ -73,13 +75,17 @@ export const Navbar = ({ locale, t }: Readonly<NavbarProps>) => {
               role="group"
             >
               {([
-                { value: "pl", label: "PL", flag: "🇵🇱" },
-                { value: "en", label: "EN", flag: "🇬🇧" },
+                { value: "pl", label: "PL", name: "Polski", flag: "🇵🇱" },
+                { value: "en", label: "EN", name: "English", flag: "🇬🇧" },
+                { value: "de", label: "DE", name: "Deutsch", flag: "🇩🇪" },
               ] as const).map((option) => (
                 <Link
                   key={option.value}
                   href={switchLocalePath(pathname, option.value)}
                   hrefLang={option.value}
+                  lang={option.value}
+                  title={option.name}
+                  aria-label={option.name}
                   onClick={(event) => handleLocaleChange(event, option.value)}
                   className={`inline-flex h-6 items-center gap-1.5 rounded-sm px-2 text-sm font-medium transition-colors ${
                     option.value === locale

@@ -6,6 +6,7 @@ import { SITE_URL } from "@/lib/site";
 const routes: { path: string; changeFrequency: "weekly" | "monthly" | "yearly"; priority: number }[] = [
   { path: "/", changeFrequency: "weekly", priority: 1 },
   { path: "/pl/", changeFrequency: "weekly", priority: 1 },
+  { path: "/de/", changeFrequency: "weekly", priority: 1 },
   { path: "/en/support/", changeFrequency: "monthly", priority: 0.5 },
   { path: "/pl/support/", changeFrequency: "monthly", priority: 0.5 },
   { path: "/en/privacy/", changeFrequency: "yearly", priority: 0.3 },

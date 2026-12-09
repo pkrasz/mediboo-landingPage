@@ -42,7 +42,13 @@ interface TestimonialsProps {
   t: Dictionary["testimonials"];
 }
 
+// Hidden when there are no testimonials (e.g. /de/: German law, UWG §5b, requires saying
+// how reviews are verified, so none are shown there until they are verified).
 export function Testimonials({ t }: Readonly<TestimonialsProps>) {
+  if (t.items.length === 0) {
+    return null;
+  }
+
   return (
     <>
       <SectionTitle

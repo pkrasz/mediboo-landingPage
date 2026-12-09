@@ -1,0 +1,157 @@
+{
+  "metadata": {
+    "siteDescription": "Fieber, Medikamente und Symptome deines Kindes mit Uhrzeit festhalten. Fieberkalender, Erinnerungen und der ganze Verlauf für den Kinderarzt."
+  },
+  "site": {
+    "productName": "MediBoo",
+    "tagline": "Gesundheitstagebuch für die ganze Familie"
+  },
+  "nav": {
+    "features": "Funktionen",
+    "howItWorks": "So funktioniert's",
+    "testimonials": "Stimmen",
+    "faq": "FAQ",
+    "languageLabel": "Sprache"
+  },
+  "landing": {
+    "eyebrow": "Fiebertagebuch-App für Eltern",
+    "title": "Fieber und Medikamente deines Kindes – Stunde für Stunde im Blick.",
+    "description": "Trag Temperatur, Symptome und jede Medikamentengabe mit Datum und Uhrzeit ein. Plane Behandlungen mit Erinnerungen und hab beim Kinderarzt den ganzen Verlauf parat. Getrennt für jedes Familienmitglied.",
+    "appStoreAria": "Im App Store laden",
+    "googlePlayAria": "Auf die Google-Play-Warteliste setzen",
+    "appPreviewAlt": "MediBoo App-Vorschau: Fiebertagebuch und Fieberkalender",
+    "chips": [
+      "Datenschutz zuerst: keine KI-Modelle, die mit Gesundheitsdaten trainiert werden",
+      "App-Sperre per PIN oder Face ID / Touch ID",
+      "Fieberkalender mit Farben je nach Temperatur (°C)"
+    ],
+    "features": {
+      "preTitle": "Funktionen",
+      "title": "Fiebertagebuch, Medikamente und Arztbesuche in einer App.",
+      "description": "MediBoo hält fest, wie eine Krankheit verläuft: Fieber, Symptome, Medikamentengaben, Arztbesuche und Befunde. Einfach, übersichtlich und mit Fokus auf den Schutz deiner Daten.",
+      "cards": [
+        {
+          "title": "Fiebertagebuch und Symptomtagebuch",
+          "body": "Notiere Temperatur, Husten, Schnupfen, Schmerzen und andere Symptome mit genauer Uhrzeit. Im Kalender siehst du die Fieberkurve deines Kindes auf einen Blick."
+        },
+        {
+          "title": "Medikamententagebuch und Erinnerungen",
+          "body": "Halte fest, was wann gegeben wurde, zum Beispiel Paracetamol oder Ibuprofen. Leg Name, Dauer und Gaben pro Tag fest, und dein iPhone erinnert dich an die nächste Gabe."
+        },
+        {
+          "title": "Arztbesuche, Praxen und Anhänge",
+          "body": "Speichere Anlass, Fragen an die Ärztin oder den Arzt, Notizen sowie Fotos und PDFs. Ärzte und Praxen merkt sich die App, damit der nächste Termin schneller eingetragen ist."
+        }
+      ]
+    },
+    "howItWorks": {
+      "preTitle": "So funktioniert's",
+      "title": "Drei Schritte, die bei Krankheit Ruhe bringen.",
+      "description": "Ein Eintrag dauert nur Sekunden. Wenn es zum Kinderarzt geht, hast du den ganzen Verlauf parat, ohne zu raten.",
+      "stepLabel": "Schritt",
+      "items": [
+        "Wähle ein Profil (Kind, Erwachsener oder Haustier) und trag Temperatur oder Symptome mit Datum und Uhrzeit ein.",
+        "Notiere eine Medikamentengabe oder leg einen Behandlungsplan mit Erinnerungen an.",
+        "Bereite den Arztbesuch vor: Fragen, Notizen, Anhänge und der Verlauf im Kalender."
+      ]
+    },
+    "faq": {
+      "preTitle": "FAQ",
+      "title": "Häufige Fragen",
+      "description": "Antworten zu Familienprofilen, Datenschutz und dem Dosisrechner.",
+      "items": [
+        {
+          "question": "Funktioniert MediBoo für die ganze Familie?",
+          "answer": "Ja. Du kannst mehrere Profile für Kinder, Erwachsene und sogar Haustiere anlegen. Jedes Profil hat seinen eigenen, getrennten Gesundheitsverlauf. Mit Family Space (Pro) teilst du Profile mit bis zu 3 weiteren Betreuungspersonen, zum Beispiel mit dem anderen Elternteil."
+        },
+        {
+          "question": "Wie schützt ihr meine Gesundheitsdaten?",
+          "answer": "MediBoo nutzt keine KI-Modelle, die aus Gesundheitseinträgen lernen. Die App lässt sich per PIN oder Face ID / Touch ID sperren. Wir erfassen keine Daten wie deinen vollständigen Namen."
+        },
+        {
+          "question": "Worauf basiert der Dosisrechner?",
+          "answer": "Der Rechner berechnet die Dosis von Paracetamol und Ibuprofen anhand des Körpergewichts (mg/kg), auf Basis der pädiatrischen Empfehlungen der Weltgesundheitsorganisation (WHO, Pocket Book of Hospital Care for Children). Er dient nur zur Orientierung und ersetzt keinen ärztlichen Rat. Frag im Zweifel immer deine Kinderärztin, deinen Kinderarzt oder in der Apotheke nach."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Starte dein Fiebertagebuch auf dem iPhone.",
+      "description": "Schneller eintragen. Ruhiger entscheiden. Beim nächsten Arztbesuch den ganzen Verlauf parat haben."
+    }
+  },
+  "testimonials": {
+    "preTitle": "Stimmen",
+    "title": "Eltern sagen: Das spart Nerven.",
+    "description": "Weniger im Kopf behalten, mehr Ordnung. So beschreiben MediBoo-Nutzer die App am häufigsten.",
+    "items": []
+  },
+  "waitlist": {
+    "eyebrow": "Android-Warteliste",
+    "title": "Für frühen Zugang anmelden",
+    "successTitle": "Alles klar",
+    "successBody": "Danke! Du stehst jetzt auf der Android-Warteliste.",
+    "successClose": "Schließen",
+    "successBackHome": "Zur Startseite",
+    "closeAria": "Wartelisten-Formular schließen",
+    "emailLabel": "E-Mail-Adresse",
+    "emailPlaceholder": "du@beispiel.de",
+    "consent": "Ich möchte Updates zum Android-Start per E-Mail erhalten.",
+    "submit": "Anmelden",
+    "submitting": "Wird gesendet …",
+    "error": "Deine Anmeldung konnte nicht gespeichert werden. Bitte versuch es gleich noch einmal."
+  },
+  "footer": {
+    "description": "MediBoo ordnet Symptome, Fieber, Medikamente und Arztbesuche. Datenschutz zuerst, ohne KI, mit App-Sperre per PIN oder Biometrie.",
+    "support": "Support",
+    "privacy": "Datenschutz (EN)",
+    "terms": "Nutzungsbedingungen (EN)",
+    "deleteData": "Daten löschen (EN)",
+    "copyright": "Alle Rechte vorbehalten."
+  },
+  "documents": {
+    "label": "Dokument",
+    "terms": {
+      "title": "Nutzungsbedingungen",
+      "intro": "Diese Bedingungen beschreiben die Grundregeln für die Nutzung der MediBoo-Website und der mobilen App."
+    },
+    "privacy": {
+      "title": "Datenschutzerklärung",
+      "intro": "Diese Erklärung beschreibt, welche Daten MediBoo verarbeitet und wofür sie genutzt werden."
+    }
+  },
+  "deleteData": {
+    "eyebrow": "Datenlöschung",
+    "title": "Dauerhafte Löschung deiner Daten beantragen",
+    "description": "Fülle dieses Formular aus, um die Löschung deiner MediBoo-Kontodaten zu beantragen. Eventuell melden wir uns, um zu bestätigen, dass das Konto dir gehört.",
+    "note": "Gib die E-Mail-Adresse an, die du in der App nutzt, und alles, was uns hilft, das Konto zu finden.",
+    "instructionTrigger": "Wo finde ich das?",
+    "instructionTitle": "Wo finde ich meine User ID?",
+    "instructionDescription": "Öffne in der MediBoo-App die Einstellungen. Unten links siehst du deine Kennung im Format: User ID: MB-xxxxxxxx",
+    "instructionCloseAria": "Hinweis zur User ID schließen",
+    "successTitle": "Antrag erhalten",
+    "successBody": "Danke! Wir haben deinen Antrag erhalten und melden uns bei Bedarf per E-Mail.",
+    "successClose": "Schließen",
+    "successBackHome": "Zur Startseite",
+    "nameLabel": "Vollständiger Name",
+    "emailLabel": "E-Mail des Kontos",
+    "userIdLabel": "User ID",
+    "userIdPlaceholder": "Deine User ID in der App",
+    "messageLabel": "Details zum Antrag",
+    "messagePlaceholder": "Bitte löscht alle Kontodaten, die mit dieser E-Mail-Adresse verbunden sind.",
+    "submit": "Antrag senden",
+    "submitting": "Wird gesendet …",
+    "error": "Das Formular konnte nicht gesendet werden. Bitte versuch es noch einmal."
+  },
+  "support": {
+    "eyebrow": "Support",
+    "title": "Brauchst du Hilfe mit MediBoo?",
+    "description": "Bei Fragen zur App, zu deinem Konto oder zu den Daten im Gesundheitstagebuch helfen wir gern.",
+    "emailLabel": "Support-E-Mail",
+    "faqLabel": "FAQ",
+    "faqDescription": "Schnelle Antworten zu Datenschutz, Verfügbarkeit und den wichtigsten Funktionen.",
+    "privacyLabel": "Datenschutzerklärung",
+    "privacyDescription": "So geht MediBoo mit personenbezogenen und gesundheitsbezogenen Daten um.",
+    "termsLabel": "Nutzungsbedingungen",
+    "termsDescription": "Die Regeln für die Nutzung der MediBoo-Website und der App."
+  }
+}

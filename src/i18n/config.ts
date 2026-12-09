@@ -1,14 +1,22 @@
-export const locales = ["pl", "en"] as const;
+export const locales = ["pl", "en", "de"] as const;
 
 export type Locale = (typeof locales)[number];
 
 export const defaultLocale: Locale = "en";
 
+// Locales that only have a home page. Their subpages (support, privacy, terms,
+// delete-data) fall back to the English pages.
+const homeOnlyLocales: readonly Locale[] = ["de"];
+
 export function isLocale(value: string): value is Locale {
   return locales.includes(value as Locale);
 }
 
-// Home URL per locale: English lives at "/" (canonical), Polish at "/pl/".
+export function hasSubpages(locale: Locale) {
+  return !homeOnlyLocales.includes(locale);
+}
+
+// Home URL per locale: English lives at "/" (canonical), other locales at "/<locale>/".
 export function localeHomePath(locale: Locale) {
   return locale === defaultLocale ? "/" : `/${locale}/`;
 }
@@ -20,12 +28,12 @@ export function withLocalePrefix(locale: Locale, path = "/") {
 
   const normalizedPath = path.startsWith("/") ? path : `/${path}`;
 
-  // Home-page anchors, e.g. "/#faq" -> "/#faq" (en) or "/pl/#faq" (pl).
+  // Home-page anchors, e.g. "/#faq" -> "/#faq" (en), "/pl/#faq" (pl), "/de/#faq" (de).
   if (normalizedPath.startsWith("/#")) {
     return `${localeHomePath(locale)}${normalizedPath.slice(1)}`;
   }
 
-  return `/${locale}${normalizedPath}`;
+  return `/${hasSubpages(locale) ? locale : defaultLocale}${normalizedPath}`;
 }
 
 function isHomePath(pathname: string) {
@@ -35,7 +43,8 @@ function isHomePath(pathname: string) {
 }
 
 export function switchLocalePath(pathname: string, locale: Locale) {
-  if (isHomePath(pathname)) {
+  // Home pages, and any page when the target locale has no subpages, switch to that locale's home.
+  if (isHomePath(pathname) || !hasSubpages(locale)) {
     return localeHomePath(locale);
   }
 
