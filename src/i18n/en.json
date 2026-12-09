@@ -23,7 +23,7 @@
     "chips": [
       "Privacy first: no AI models trained on health data",
       "App lock with PIN or Face ID / Touch ID",
-      "Calendar with fever-level color coding"
+      "Fever calendar color-coded by temperature (°F or °C)"
     ],
     "features": {
       "preTitle": "Features",
@@ -70,7 +70,7 @@
         },
         {
           "question": "Which guidelines is the fever dose calculator based on?",
-          "answer": "The calculator uses weight-based dosing guidance (mg/kg). Source: World Health Organization (WHO), Pocket Book of Hospital Care for Children. This feature is for informational purposes only and does not replace medical advice."
+          "answer": "The calculator estimates acetaminophen (paracetamol) and ibuprofen doses by weight (mg/kg), based on World Health Organization (WHO) guidance, Pocket Book of Hospital Care for Children. It is for information only and does not replace advice from your pediatrician or pharmacist."
         }
       ]
     },
