@@ -19,14 +19,13 @@ const localizedAssets = {
   hero: {
     pl: { small: "/images/heroDeviceView_pl-600.webp", large: "/images/heroDeviceView_pl-1060.webp" },
     en: { small: "/images/heroDeviceView_en-600.webp", large: "/images/heroDeviceView_en-1060.webp" },
-    // No German app screenshot yet: the DE page shows the English one.
-    de: { small: "/images/heroDeviceView_en-600.webp", large: "/images/heroDeviceView_en-1060.webp" },
+    de: { small: "/images/heroDeviceView_de-600.webp", large: "/images/heroDeviceView_de-1060.webp" },
   },
   // Full-size PNG of the hero, used as the JSON-LD screenshot.
   heroScreenshot: {
     pl: "/images/heroDeviceView_pl.png",
     en: "/images/heroDeviceView_en.png",
-    de: "/images/heroDeviceView_en.png",
+    de: "/images/heroDeviceView_de.png",
   },
   userIdInstruction: {
     pl: "/images/userIdInstruction_pl.png",
