@@ -6,9 +6,7 @@ import {
   HOME_DESCRIPTION_PL,
   HOME_TITLE_EN,
   HOME_TITLE_PL,
-  OG_IMAGE_HEIGHT,
-  OG_IMAGE_PATH,
-  OG_IMAGE_WIDTH,
+  OG_IMAGES,
   SITE_NAME,
   SITE_URL,
 } from "@/lib/site";
@@ -59,7 +57,8 @@ export function createPageMetadata({
   openGraph = false,
   includeAppleSmartBanner = true,
 }: PageMetadataOptions): Metadata {
-  const imageUrl = toAbsoluteUrl(OG_IMAGE_PATH);
+  const ogImage = OG_IMAGES[locale];
+  const imageUrl = toAbsoluteUrl(ogImage.path);
 
   return {
     title,
@@ -79,9 +78,9 @@ export function createPageMetadata({
           images: [
             {
               url: imageUrl,
-              width: OG_IMAGE_WIDTH,
-              height: OG_IMAGE_HEIGHT,
-              alt: `${SITE_NAME} social sharing image`,
+              width: ogImage.width,
+              height: ogImage.height,
+              alt: ogImage.alt,
             },
           ],
         }
@@ -91,7 +90,7 @@ export function createPageMetadata({
           card: "summary_large_image",
           title,
           description,
-          images: [imageUrl],
+          images: [{ url: imageUrl, alt: ogImage.alt }],
         }
       : undefined,
     other:

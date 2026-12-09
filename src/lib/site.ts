@@ -6,10 +6,23 @@ export const HOME_DESCRIPTION_EN =
   "MediBoo helps you track symptoms, medications, doctor visits and health history for your whole family.";
 export const HOME_DESCRIPTION_PL =
   "MediBoo pomaga śledzić objawy, leki, wizyty lekarskie i historię zdrowia całej rodziny.";
-export const OG_IMAGE_PATH = "/og-image.png";
-// Real pixel size of public/og-image.png (portrait app screenshot). A 1200x630 card is still to be designed.
-export const OG_IMAGE_WIDTH = 840;
-export const OG_IMAGE_HEIGHT = 1612;
+// Open Graph / Twitter share images per locale.
+// EN: 1200x630 brand card from Brand (source: mediboo-growth/seo/og-image-en-1200x630.source.py).
+// PL: portrait app screenshot (840x1612) until a PL card exists.
+export const OG_IMAGES = {
+  en: {
+    path: "/og-image-en.png",
+    width: 1200,
+    height: 630,
+    alt: "MediBoo app mascot Boo with the MediBoo name",
+  },
+  pl: {
+    path: "/og-image.png",
+    width: 840,
+    height: 1612,
+    alt: "MediBoo social sharing image",
+  },
+} as const;
 export const APP_ICON_PATH = "/icons/mediboo-icon-512.png";
 export const SUPPORT_EMAIL = "mediboo.apps@gmail.com";
 
