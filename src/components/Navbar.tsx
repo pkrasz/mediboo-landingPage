@@ -3,6 +3,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname, useRouter } from "next/navigation";
+import type { MouseEvent } from "react";
 import { Container } from "@/components/Container";
 import type { Dictionary } from "@/i18n";
 import { type Locale, switchLocalePath, withLocalePrefix } from "@/i18n/config";
@@ -22,12 +23,15 @@ export const Navbar = ({ locale, t }: Readonly<NavbarProps>) => {
     { href: `${withLocalePrefix(locale)}#faq`, label: t.nav.faq },
   ];
 
-  const handleLocaleChange = (nextLocale: Locale) => {
+  const handleLocaleChange = (event: MouseEvent<HTMLAnchorElement>, nextLocale: Locale) => {
     window.localStorage.setItem("mb_locale", nextLocale);
 
-    const nextPath = switchLocalePath(pathname, nextLocale);
+    // Keep the current section anchor when switching language.
     const hash = window.location.hash;
-    router.push(`${nextPath}${hash}`);
+    if (hash) {
+      event.preventDefault();
+      router.push(`${switchLocalePath(pathname, nextLocale)}${hash}`);
+    }
   };
 
   return (
@@ -37,12 +41,11 @@ export const Navbar = ({ locale, t }: Readonly<NavbarProps>) => {
           <Link href={withLocalePrefix(locale)} className="flex items-center gap-3">
             <span className="flex h-11 w-11 items-center justify-center overflow-hidden md:h-12 md:w-12">
               <Image
-                src="/brand/logoBuu.png"
+                src="/brand/logoBuu-96.webp"
                 alt="MediBoo logo"
-                width={778}
-                height={779}
+                width={96}
+                height={96}
                 className="h-full w-full object-contain"
-                priority
               />
             </span>
             <span>
@@ -73,22 +76,23 @@ export const Navbar = ({ locale, t }: Readonly<NavbarProps>) => {
                 { value: "pl", label: "PL", flag: "🇵🇱" },
                 { value: "en", label: "EN", flag: "🇬🇧" },
               ] as const).map((option) => (
-                <button
+                <Link
                   key={option.value}
-                  type="button"
-                  onClick={() => handleLocaleChange(option.value)}
+                  href={switchLocalePath(pathname, option.value)}
+                  hrefLang={option.value}
+                  onClick={(event) => handleLocaleChange(event, option.value)}
                   className={`inline-flex h-6 items-center gap-1.5 rounded-sm px-2 text-sm font-medium transition-colors ${
                     option.value === locale
                       ? "bg-primary/10 text-primary"
                       : "bg-transparent text-muted-text hover:text-primary"
                   }`}
-                  aria-pressed={option.value === locale}
+                  aria-current={option.value === locale ? "true" : undefined}
                 >
                   <span aria-hidden="true" className="text-xs">
                     {option.flag}
                   </span>
                   <span>{option.label}</span>
-                </button>
+                </Link>
               ))}
             </div>
           </div>

@@ -2,23 +2,23 @@ import { MarkdownContent } from "@/components/MarkdownContent";
 import { getDictionary } from "@/i18n";
 import { createPageMetadata } from "@/lib/metadata";
 
-const dictionary = getDictionary("en");
+const dictionary = getDictionary("pl");
 
 export const metadata = createPageMetadata({
   title: dictionary.documents.terms.title,
-  description: "Review the MediBoo Terms of Use for the website and mobile app.",
-  canonical: "https://mediboo.app/en/terms",
-  locale: "en",
+  description: "Przeczytaj regulamin MediBoo dotyczący strony internetowej i aplikacji mobilnej.",
+  canonical: "https://mediboo.app/pl/terms/",
+  locale: "pl",
   localizedUrls: {
-    en: "/en/terms",
-    pl: "/pl/terms",
+    en: "/en/terms/",
+    pl: "/pl/terms/",
   },
 });
 
-export default function EnglishTermsPage() {
+export default function PolishTermsPage() {
   return (
     <MarkdownContent
-      fileName="terms.en.md"
+      fileName="terms.pl.md"
       title={dictionary.documents.terms.title}
       intro={dictionary.documents.terms.intro}
       documentLabel={dictionary.documents.label}

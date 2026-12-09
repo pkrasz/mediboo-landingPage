@@ -7,11 +7,11 @@ const dictionary = getDictionary("en");
 export const metadata = createPageMetadata({
   title: dictionary.deleteData.title,
   description: "Submit a MediBoo account data deletion request and provide the details needed to identify your account.",
-  canonical: "https://mediboo.app/en/delete-data",
+  canonical: "https://mediboo.app/en/delete-data/",
   locale: "en",
   localizedUrls: {
-    en: "/en/delete-data",
-    pl: "/pl/delete-data",
+    en: "/en/delete-data/",
+    pl: "/pl/delete-data/",
   },
 });
 

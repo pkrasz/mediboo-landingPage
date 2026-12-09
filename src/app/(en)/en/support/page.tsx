@@ -7,11 +7,11 @@ const dictionary = getDictionary("en");
 export const metadata = createPageMetadata({
   title: "Support – MediBoo",
   description: "Get support for MediBoo, find FAQ answers, and reach the team by email.",
-  canonical: "https://mediboo.app/en/support",
+  canonical: "https://mediboo.app/en/support/",
   locale: "en",
   localizedUrls: {
-    en: "/en/support",
-    pl: "/pl/support",
+    en: "/en/support/",
+    pl: "/pl/support/",
   },
 });
 

@@ -11,9 +11,10 @@ const localizedAssets = {
       en: "/badges/waitlistOnGooglePlay_EN.png",
     },
   },
+  // Hero is 1758x1446 at source; served as WebP at 600w (phones) and 1060w (desktop @2x).
   hero: {
-    pl: "/images/heroDeviceView_pl.png",
-    en: "/images/heroDeviceView_en.png",
+    pl: { small: "/images/heroDeviceView_pl-600.webp", large: "/images/heroDeviceView_pl-1060.webp" },
+    en: { small: "/images/heroDeviceView_en-600.webp", large: "/images/heroDeviceView_en-1060.webp" },
   },
   userIdInstruction: {
     pl: "/images/userIdInstruction_pl.png",
@@ -25,7 +26,13 @@ export function getLocaleAssets(locale: Locale) {
   return {
     appStoreBadge: localizedAssets.badges.appStore[locale],
     googlePlayBadge: localizedAssets.badges.googlePlay[locale],
-    heroImage: localizedAssets.hero[locale],
+    heroImage: {
+      src: localizedAssets.hero[locale].large,
+      srcSet: `${localizedAssets.hero[locale].small} 600w, ${localizedAssets.hero[locale].large} 1060w`,
+      sizes: "(min-width: 1280px) 530px, (min-width: 1024px) 480px, (min-width: 640px) 340px, 300px",
+      width: 1060,
+      height: 872,
+    },
     userIdInstructionImage: localizedAssets.userIdInstruction[locale],
   };
 }
