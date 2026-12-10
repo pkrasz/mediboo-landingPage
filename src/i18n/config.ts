@@ -56,5 +56,7 @@ export function switchLocalePath(pathname: string, locale: Locale) {
     return segments.join("/");
   }
 
-  return withLocalePrefix(locale, pathname);
+  // Unprefixed pages (EN-only, e.g. /guides/*) have no translations: stay on the page for EN,
+  // go to the locale's home otherwise.
+  return locale === defaultLocale ? pathname : localeHomePath(locale);
 }
