@@ -102,12 +102,17 @@ export function LandingPage({ locale, dictionary }: Readonly<LandingPageProps>) 
           <div className="relative mx-auto w-full max-w-[320px] sm:max-w-[360px] lg:mx-0 lg:justify-self-end lg:max-w-[500px] xl:max-w-[560px]">
             <div className="absolute inset-x-3 bottom-6 top-6 rounded-[32px] bg-secondary/70 blur-3xl lg:inset-x-5 lg:bottom-6 lg:top-6 xl:inset-x-6 xl:bottom-8 xl:top-8" />
             <div className="relative flex justify-center lg:justify-end">
-              <Image
-                src={assets.heroImage}
+              {/* Plain <img> because images are unoptimized in the static export: next/image would not emit a srcset. */}
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src={assets.heroImage.src}
+                srcSet={assets.heroImage.srcSet}
+                sizes={assets.heroImage.sizes}
                 alt={landing.appPreviewAlt}
-                width={1290}
-                height={2796}
-                priority
+                width={assets.heroImage.width}
+                height={assets.heroImage.height}
+                fetchPriority="high"
+                decoding="async"
                 className="mx-auto h-auto w-full max-w-[300px] object-contain drop-shadow-[0_12px_30px_rgba(33,33,33,0.12)] sm:max-w-[340px] lg:mr-0 lg:max-w-[480px] xl:max-w-[530px]"
               />
             </div>

@@ -1,19 +1,13 @@
 import type { Metadata } from "next";
 import type { Locale } from "@/i18n/config";
-import {
-  APPLE_APP_STORE_ID,
-  HOME_DESCRIPTION_EN,
-  HOME_DESCRIPTION_PL,
-  HOME_TITLE_EN,
-  HOME_TITLE_PL,
-  OG_IMAGE_PATH,
-  SITE_NAME,
-  SITE_URL,
-} from "@/lib/site";
+import { localeHomePath } from "@/i18n/config";
+import { APPLE_APP_STORE_ID, HOME_DESCRIPTIONS, HOME_TITLES, OG_IMAGES, SITE_NAME, SITE_URL } from "@/lib/site";
 
+// Language versions of a page. Subpages exist in en/pl only; home pages also have de.
 type LocalizedUrls = {
   en: string;
   pl: string;
+  de?: string;
 };
 
 interface PageMetadataOptions {
@@ -34,16 +28,14 @@ function toAbsoluteUrl(path: string) {
   return `${SITE_URL}${path}`;
 }
 
-function toOpenGraphLocale(locale: Locale) {
-  return locale === "pl" ? "pl_PL" : "en_US";
-}
+const OPEN_GRAPH_LOCALES: Record<Locale, string> = { en: "en_US", pl: "pl_PL", de: "de_DE" };
 
+// hreflang uses bare language codes (en, pl, de) so every region (en-GB, de-AT, de-CH…) matches.
 export function buildLocalizedAlternates(urls: LocalizedUrls) {
   return {
     en: toAbsoluteUrl(urls.en),
-    "en-US": toAbsoluteUrl(urls.en),
     pl: toAbsoluteUrl(urls.pl),
-    "pl-PL": toAbsoluteUrl(urls.pl),
+    ...(urls.de ? { de: toAbsoluteUrl(urls.de) } : {}),
     "x-default": toAbsoluteUrl(urls.en),
   };
 }
@@ -55,9 +47,10 @@ export function createPageMetadata({
   locale,
   localizedUrls,
   openGraph = false,
-  includeAppleSmartBanner = false,
+  includeAppleSmartBanner = true,
 }: PageMetadataOptions): Metadata {
-  const imageUrl = toAbsoluteUrl(OG_IMAGE_PATH);
+  const ogImage = OG_IMAGES[locale];
+  const imageUrl = toAbsoluteUrl(ogImage.path);
 
   return {
     title,
@@ -73,13 +66,13 @@ export function createPageMetadata({
           url: canonical,
           type: "website",
           siteName: SITE_NAME,
-          locale: toOpenGraphLocale(locale),
+          locale: OPEN_GRAPH_LOCALES[locale],
           images: [
             {
               url: imageUrl,
-              width: 1200,
-              height: 630,
-              alt: `${SITE_NAME} social sharing image`,
+              width: ogImage.width,
+              height: ogImage.height,
+              alt: ogImage.alt,
             },
           ],
         }
@@ -89,7 +82,7 @@ export function createPageMetadata({
           card: "summary_large_image",
           title,
           description,
-          images: [imageUrl],
+          images: [{ url: imageUrl, alt: ogImage.alt }],
         }
       : undefined,
     other:
@@ -101,33 +94,55 @@ export function createPageMetadata({
   };
 }
 
-export function createHomeMetadata(locale: Locale): Metadata {
-  if (locale === "pl") {
-    return createPageMetadata({
-      title: HOME_TITLE_PL,
-      description: HOME_DESCRIPTION_PL,
-      canonical: toAbsoluteUrl("/pl"),
-      locale,
-      localizedUrls: {
-        en: "/",
-        pl: "/pl",
-      },
-      openGraph: true,
-    });
-  }
+const HOME_URLS: LocalizedUrls = { en: "/", pl: "/pl/", de: "/de/" };
 
+export function createHomeMetadata(locale: Locale): Metadata {
   return createPageMetadata({
-    title: HOME_TITLE_EN,
-    description: HOME_DESCRIPTION_EN,
-    canonical: SITE_URL,
+    title: HOME_TITLES[locale],
+    description: HOME_DESCRIPTIONS[locale],
+    canonical: toAbsoluteUrl(localeHomePath(locale)),
     locale,
-    localizedUrls: {
-      en: "/",
-      pl: "/pl",
-    },
+    localizedUrls: HOME_URLS,
     openGraph: true,
-    includeAppleSmartBanner: true,
   });
+}
+
+const ICONS_VERSION = "20260316";
+
+// Shared by the root layouts of the (en), (pl) and (de) route groups. Pages override title, description and alternates.
+export function createRootMetadata(locale: Locale): Metadata {
+  return {
+    metadataBase: new URL(SITE_URL),
+    applicationName: SITE_NAME,
+    title: HOME_TITLES[locale],
+    description: HOME_DESCRIPTIONS[locale],
+    manifest: `/site.webmanifest?v=${ICONS_VERSION}`,
+    icons: {
+      icon: [
+        { url: `/icons/mediboo-favicon.ico?v=${ICONS_VERSION}`, sizes: "any" },
+        {
+          url: `/icons/mediboo-favicon-16x16.png?v=${ICONS_VERSION}`,
+          sizes: "16x16",
+          type: "image/png",
+        },
+        {
+          url: `/icons/mediboo-favicon-32x32.png?v=${ICONS_VERSION}`,
+          sizes: "32x32",
+          type: "image/png",
+        },
+        { url: `/icons/mediboo-icon-192.png?v=${ICONS_VERSION}`, sizes: "192x192", type: "image/png" },
+        { url: `/icons/mediboo-icon-512.png?v=${ICONS_VERSION}`, sizes: "512x512", type: "image/png" },
+      ],
+      shortcut: [{ url: `/icons/mediboo-favicon.ico?v=${ICONS_VERSION}` }],
+      apple: [
+        {
+          url: `/icons/mediboo-apple-touch-icon.png?v=${ICONS_VERSION}`,
+          sizes: "180x180",
+          type: "image/png",
+        },
+      ],
+    },
+  };
 }
 
 export { toAbsoluteUrl };
