@@ -39,6 +39,7 @@ export function trackEvent(
   eventName:
     | "android_waitlist_click"
     | "app_store_click"
+    | "file_download"
     | "google_play_click"
     | "waitlist_submit",
   params?: Record<string, unknown>,

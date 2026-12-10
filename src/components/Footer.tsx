@@ -51,6 +51,22 @@ export function Footer({ locale, t }: Readonly<FooterProps>) {
           </div>
         </div>
 
+        {locale === "en" ? (
+          // EN-only guides (SEO Wave 1).
+          <div className="flex flex-wrap items-center gap-x-1 gap-y-2 border-t border-border/80 py-4 text-sm text-muted-text">
+            <span className="px-3 font-semibold text-primary">Free printables:</span>
+            <Link
+              href="/guides/printable-medication-log/"
+              className="rounded-md px-3 py-2 hover:bg-background hover:text-primary"
+            >
+              Medication log for kids
+            </Link>
+            <Link href="/guides/kids-fever-log/" className="rounded-md px-3 py-2 hover:bg-background hover:text-primary">
+              Kids fever log and chart
+            </Link>
+          </div>
+        ) : null}
+
         <div className="border-t border-border/80 py-5 text-sm text-muted-text">
           Copyright {new Date().getFullYear()} {t.site.productName}. {t.footer.copyright}
         </div>

@@ -15,8 +15,10 @@ interface PageMetadataOptions {
   description: string;
   canonical: string;
   locale: Locale;
-  localizedUrls: LocalizedUrls;
+  // Omit for single-language pages (e.g. the EN-only /guides/): no hreflang alternates are emitted.
+  localizedUrls?: LocalizedUrls;
   openGraph?: boolean;
+  ogType?: "website" | "article";
   includeAppleSmartBanner?: boolean;
 }
 
@@ -47,6 +49,7 @@ export function createPageMetadata({
   locale,
   localizedUrls,
   openGraph = false,
+  ogType = "website",
   includeAppleSmartBanner = true,
 }: PageMetadataOptions): Metadata {
   const ogImage = OG_IMAGES[locale];
@@ -57,14 +60,14 @@ export function createPageMetadata({
     description,
     alternates: {
       canonical,
-      languages: buildLocalizedAlternates(localizedUrls),
+      ...(localizedUrls ? { languages: buildLocalizedAlternates(localizedUrls) } : {}),
     },
     openGraph: openGraph
       ? {
           title,
           description,
           url: canonical,
-          type: "website",
+          type: ogType,
           siteName: SITE_NAME,
           locale: OPEN_GRAPH_LOCALES[locale],
           images: [
