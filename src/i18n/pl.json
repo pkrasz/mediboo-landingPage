@@ -66,7 +66,7 @@
         },
         {
           "question": "Jak dbacie o prywatność danych zdrowotnych?",
-          "answer": "MediBoo nie używa żadnych modeli AI do uczenia się na wpisach zdrowotnych. Dodatkowo aplikacja posiada blokadę: PIN lub biometrię urządzenia. Nie zbieramy danych identyfikujących użytkowników, np. imienia i nazwiska."
+          "answer": "MediBoo nie używa żadnych modeli AI do uczenia się na wpisach zdrowotnych. Dodatkowo aplikacja posiada blokadę: PIN lub biometrię urządzenia. Logujesz się e-mailem, przez Apple, Google lub Facebook. Do konta przechowujemy Twój adres e-mail i dane logowania. Kopie zapasowe są przechowywane na serwerach w Londynie (Wielka Brytania). Treści wpisów o zdrowiu nigdy nie trafiają do analityki ani reklam."
         },
         {
           "question": "Na jakich wytycznych opiera się kalkulator dawek przeciwgorączkowych?",

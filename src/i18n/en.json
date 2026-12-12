@@ -66,7 +66,7 @@
         },
         {
           "question": "How do you protect health data privacy?",
-          "answer": "MediBoo does not use any AI models to learn from health entries. The app also includes App Lock with a PIN or device biometrics. We do not collect personally identifying data such as full name."
+          "answer": "MediBoo does not use any AI models to learn from health entries. The app also includes App Lock with a PIN or device biometrics. You sign in with email, Apple, Google or Facebook. For your account we store your email address and sign-in details. Backups are stored on servers in London (UK). The content of your health entries is never sent to analytics or used for ads."
         },
         {
           "question": "Which guidelines is the fever dose calculator based on?",

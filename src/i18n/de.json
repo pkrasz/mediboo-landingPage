@@ -62,11 +62,11 @@
       "items": [
         {
           "question": "Funktioniert MediBoo für die ganze Familie?",
-          "answer": "Ja. Du kannst mehrere Profile für Kinder, Erwachsene und sogar Haustiere anlegen. Jedes Profil hat seinen eigenen, getrennten Gesundheitsverlauf. Mit Family Space (Pro) teilst du Profile mit bis zu 3 weiteren Betreuungspersonen, zum Beispiel mit dem anderen Elternteil."
+          "answer": "Ja. Du kannst mehrere Profile für Kinder, Erwachsene und sogar Haustiere anlegen. Jedes Profil hat seinen eigenen, getrennten Gesundheitsverlauf. Mit Family Space (Pro, mit kostenlosem Konto) teilst du Profile mit bis zu 3 weiteren Betreuungspersonen, zum Beispiel mit dem anderen Elternteil."
         },
         {
           "question": "Wie schützt ihr meine Gesundheitsdaten?",
-          "answer": "MediBoo nutzt keine KI-Modelle, die aus Gesundheitseinträgen lernen. Die App lässt sich per PIN oder Face ID / Touch ID sperren. Wir erfassen keine Daten wie deinen vollständigen Namen."
+          "answer": "MediBoo nutzt keine KI-Modelle, die aus Gesundheitseinträgen lernen. Die App lässt sich per PIN oder Face ID / Touch ID sperren. Du meldest dich per E-Mail, Apple, Google oder Facebook an. Für dein Konto speichern wir deine E-Mail-Adresse und Anmeldedaten. Backups liegen auf Servern in London (Großbritannien). Inhalte deiner Gesundheitseinträge gehen nie in Analysen oder Werbung."
         },
         {
           "question": "Worauf basiert der Dosisrechner?",

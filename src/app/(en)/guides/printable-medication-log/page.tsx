@@ -100,7 +100,7 @@ export default function PrintableMedicationLogPage() {
         {`Paper works, and many families stick with it. It does stop working when the sheet stays on the fridge while you're at the pediatrician's office, or when one parent is at work and the other is at home.`}
       </GuideP>
       <GuideP>
-        {`MediBoo is the same log on your phone. Each dose is saved with its time. Reminders follow the schedule you set from your doctor's instructions. The full history is ready when you see the pediatrician. With Family Space (MediBoo Pro), the other parent sees each entry on their own phone.`}
+        {`MediBoo is the same log on your phone. Each dose is saved with its time. Reminders follow the schedule you set from your doctor's instructions. The full history is ready when you see the pediatrician. With Family Space (MediBoo Pro and a free account), the other parent sees each entry on their own phone.`}
       </GuideP>
       <div>
         <GuideAppStoreButton guideId={GUIDE_ID} campaign="web-guide-med-log" />
