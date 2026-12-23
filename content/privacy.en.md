@@ -1,4 +1,4 @@
-_Last updated: 11.03.2026_
+_Last updated: 23.12.2026_
 
 # MediBoo Privacy Policy
 
@@ -66,6 +66,8 @@ We may receive limited data from third parties where necessary to operate the Ap
 - app stores or payment platforms, in connection with subscription status or purchase confirmation;
 - infrastructure, analytics, storage, notification, or support providers acting on our behalf.
 
+If you install the App from the App Store in the United States, the App passes Apple's ad attribution token to our subscription provider, RevenueCat, so that we can see whether the install came from our own Apple Ads campaign (campaign, ad group and keyword); we use this data only to measure our own advertising, it does not include any health information, and we do not use it to track you across other companies' apps or websites.
+
 ## 4. How we use personal data
 
 We may use personal data for the following purposes:
@@ -129,7 +131,7 @@ If rights to the App, the App as a whole, or an organized part of the project ar
 
 Personal data may be processed in countries other than the country in which you reside, including outside the European Economic Area, where this results from the use of infrastructure, vendors, or technical services used by the App.
 
-Where required by applicable law, we use appropriate safeguards for international transfers, which may include adequacy decisions, standard contractual clauses, or other lawful transfer mechanisms. citeturn637883search1turn637883search7
+Where required by applicable law, we use appropriate safeguards for international transfers, which may include adequacy decisions, standard contractual clauses, or other lawful transfer mechanisms.
 
 ## 8. Data retention
 
@@ -167,7 +169,7 @@ Depending on your location and applicable law, you may have certain rights regar
 - withdraw consent where processing is based on consent;
 - lodge a complaint with a competent supervisory authority.
 
-These rights are not absolute and may be subject to legal conditions, limitations, and verification requirements. Data subject rights are a core part of the EU privacy framework. citeturn637883search0turn637883search3turn637883search6
+These rights are not absolute and may be subject to legal conditions, limitations, and verification requirements. Data subject rights are a core part of the EU privacy framework.
 
 To exercise your rights, you may contact us using the details at the end of this Privacy Policy. We may need to verify your identity before completing your request.
 

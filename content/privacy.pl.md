@@ -1,4 +1,4 @@
-_Ostatnia aktualizacja: 11.03.2026_
+_Ostatnia aktualizacja: 23.12.2026_
 
 # Polityka Prywatności MediBoo
 
@@ -66,6 +66,8 @@ Możemy otrzymywać ograniczone dane od podmiotów trzecich, jeżeli jest to nie
 - sklepów z aplikacjami lub platform płatniczych, w związku ze statusem subskrypcji lub potwierdzeniem zakupu;
 - dostawców infrastruktury, analityki, przechowywania danych, powiadomień lub wsparcia działających na nasze zlecenie.
 
+Jeżeli użytkownik instaluje Aplikację ze sklepu App Store w Stanach Zjednoczonych, Aplikacja przekazuje token atrybucji reklam Apple naszemu dostawcy subskrypcji, firmie RevenueCat, abyśmy mogli sprawdzić, czy instalacja pochodzi z naszej własnej kampanii Apple Ads (kampania, grupa reklam i słowo kluczowe); wykorzystujemy te dane wyłącznie do pomiaru własnych reklam, nie zawierają one żadnych informacji o zdrowiu i nie służą do śledzenia użytkownika w aplikacjach ani na stronach internetowych innych firm.
+
 ## 4. Cele przetwarzania danych osobowych
 
 Możemy wykorzystywać dane osobowe w następujących celach:
@@ -129,7 +131,7 @@ Jeżeli prawa do Aplikacji, jej całość albo zorganizowana część zostaną s
 
 Dane osobowe mogą być przetwarzane w państwach innych niż państwo zamieszkania użytkownika, w tym poza Europejskim Obszarem Gospodarczym, jeżeli jest to związane z korzystaniem z infrastruktury, dostawców lub usług technicznych używanych przez Aplikację.
 
-Jeżeli wymagają tego obowiązujące przepisy, stosujemy odpowiednie mechanizmy zabezpieczające transfer danych, takie jak decyzje stwierdzające odpowiedni stopień ochrony, standardowe klauzule umowne lub inne zgodne z prawem mechanizmy transferowe. citeturn637883search1turn637883search7
+Jeżeli wymagają tego obowiązujące przepisy, stosujemy odpowiednie mechanizmy zabezpieczające transfer danych, takie jak decyzje stwierdzające odpowiedni stopień ochrony, standardowe klauzule umowne lub inne zgodne z prawem mechanizmy transferowe.
 
 ## 8. Okres przechowywania danych
 
@@ -167,7 +169,7 @@ W zależności od miejsca zamieszkania użytkownika i obowiązującego prawa, u�
 - cofnięcia zgody, jeżeli przetwarzanie opiera się na zgodzie;
 - wniesienia skargi do właściwego organu nadzorczego.
 
-Prawa te nie mają charakteru bezwzględnego i mogą podlegać warunkom, ograniczeniom oraz wymogom weryfikacji wynikającym z prawa. Prawa podmiotów danych są podstawowym elementem reżimu ochrony danych w UE. citeturn637883search0turn637883search3turn637883search6
+Prawa te nie mają charakteru bezwzględnego i mogą podlegać warunkom, ograniczeniom oraz wymogom weryfikacji wynikającym z prawa. Prawa podmiotów danych są podstawowym elementem reżimu ochrony danych w UE.
 
 W celu skorzystania ze swoich praw użytkownik może skontaktować się z nami przy użyciu danych wskazanych na końcu niniejszej Polityki Prywatności. Możemy wymagać weryfikacji tożsamości przed realizacją żądania.
 
