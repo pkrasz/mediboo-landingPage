@@ -101,7 +101,7 @@
       },
       {
         "name": "Michal P.",
-        "role": "Opiekuje sie tez rodzicami",
+        "role": "Opiekuje się też rodzicami",
         "quote": "Dodaliśmy też dziadków — leki i wyniki w jednym miejscu. Zaskakująco wygodne w codzienności."
       },
       {
@@ -129,10 +129,10 @@
   "footer": {
     "description": "MediBoo porządkuje objawy, gorączkę, leki i wizyty — z prywatnością na pierwszym miejscu (bez AI) oraz blokadą aplikacji (PIN/biometria).",
     "support": "Wsparcie",
-    "privacy": "Polityka prywatnosci",
+    "privacy": "Polityka prywatności",
     "terms": "Regulamin",
-    "deleteData": "Usun dane",
-    "copyright": "Wszelkie prawa zastrzezone."
+    "deleteData": "Usuń dane",
+    "copyright": "Wszelkie prawa zastrzeżone."
   },
   "documents": {
     "label": "Dokument",
@@ -141,8 +141,8 @@
       "intro": "Ten regulamin opisuje podstawowe zasady korzystania ze strony internetowej i aplikacji mobilnej MediBoo."
     },
     "privacy": {
-      "title": "Polityka prywatnosci",
-      "intro": "Ta polityka wyjasnia, jakie informacje MediBoo przetwarza i jak sa one wykorzystywane do wspierania uslugi."
+      "title": "Polityka prywatności",
+      "intro": "Ta polityka wyjaśnia, jakie informacje MediBoo przetwarza i jak są one wykorzystywane do wspierania usługi."
     }
   },
   "deleteData": {
@@ -158,11 +158,11 @@
     "successBody": "Dziękujemy! Otrzymaliśmy Twoją prośbę i w razie potrzeby odpowiemy e‑mailowo.",
     "successClose": "Zamknij",
     "successBackHome": "Powrót na stronę główną",
-    "nameLabel": "Imie i nazwisko",
+    "nameLabel": "Imię i nazwisko",
     "emailLabel": "Email konta",
     "userIdLabel": "Identyfikator użytkownika",
     "userIdPlaceholder": "Twój identyfikator użytkownika w aplikacji",
-    "messageLabel": "Szczegoly prosby",
+    "messageLabel": "Szczegóły prośby",
     "messagePlaceholder": "Proszę o usunięcie wszystkich danych konta powiązanych z tym adresem e‑mail.",
     "submit": "Wyślij prośbę",
     "submitting": "Wysyłanie…",
